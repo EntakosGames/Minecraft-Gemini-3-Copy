@@ -1,0 +1,8 @@
+{
+  "name": "MineClone AI",
+  "description": "A voxel-based creative sandbox game powered by Gemini AI for building advice and creative thinking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
